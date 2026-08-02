@@ -1,0 +1,6 @@
+{
+  "name": "Royal Pay",
+  "description": "Luxury Royal Pay financial app featuring Wallet, VIP Plans, Buy/Sell, Referrals, and Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
