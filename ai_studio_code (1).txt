@@ -1,0 +1,19 @@
+├── app/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/example/
+│   │   │   │   ├── data/            # Models, Firebase & Local Repository
+│   │   │   │   ├── ui/              # Compose Screens & ViewModels
+│   │   │   │   │   ├── components/  # Reusable UI Dialogs & Components
+│   │   │   │   │   ├── navigation/  # NavHost & Screen Routing
+│   │   │   │   │   ├── screens/     # HomeScreen, SupportScreen, ProfileScreen, etc.
+│   │   │   │   │   └── theme/       # Color, Type, Theme
+│   │   │   │   └── MainActivity.kt  # Entry Point
+│   │   │   ├── res/                 # Layouts, Strings, Icons, Values
+│   │   │   └── AndroidManifest.xml  # App Permissions & Config
+│   │   └── test/                    # Unit Tests
+│   └── build.gradle.kts             # App Gradle Config
+├── gradle/                          # Gradle Wrapper & Version Catalogs
+├── build.gradle.kts                 # Project Level Gradle
+├── settings.gradle.kts              # Project Settings
+└── metadata.json                    # Platform App Info
